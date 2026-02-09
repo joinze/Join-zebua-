@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manfaat Olahraga</title>
+
+    <!-- ICON -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(270deg, orange, red, purple);
+            background-size: 600% 600%;
+            animation: bgMove 10s infinite alternate;
+            color: white;
+        }
+
+        @keyframes bgMove {
+            0% {background-position: 0% 50%;}
+            100% {background-position: 100% 50%;}
+        }
+
+        /* NAVBAR */
+        nav {
+            background: rgba(0,0,0,0.6);
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: yellow;
+            transform: scale(1.2);
+        }
+ zzcz
+        /* HEADER */
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            animation: zoomIn 2s ease;
+        }
+
+        @keyframes zoomIn {
+            from {transform: scale(0.5); opacity: 0;}
+            to {transform: scale(1); opacity: 1;}
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            text-shadow: 2px 2px black;
+        }
+
+        /* SECTION */
+        section {
+            padding: 40px 20px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 20px;
+            text-align: center;
+zzcccx            backdrop-filter: blur(5px);
+            transition: 0.4s;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .card:hover {
+            transform: rotate(3deg) scale(1.1);
+            background: rgba(0,0,0,0.4);
+        }
+
+        @keyframes float {
+            0%,100% {transform: translateY(0);}
+            50% {transform: translateY(-10px);}
+        }
+
+        .card i {
+            font-size: 40px;
+            margin-bottom: 10px;
+            color: yellow;
+        }
+
+        /* FOOTER */
+        footer {
+            background: rgba(0,0,0,0.7);
+            padding: 30px;
+            text-align: center;
+        }
+
+        footer a {
+            color: cyan;
+            margin: 10px;
+            font-size: 25px;
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: yellow;
+            transform: scale(1.3);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="Olahraga.html"> Olahraga</a></li>
+            <li><a href="Kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER -->
+    <header id="home">
+        <h1>🔥 Manfaat Olahraga Bagi Kesehatan 🔥</h1>
+        <p>Bikin badan sehat, pikiran fresh, hidup makin kuat 💪</p>
+    </header>
+
+    <!-- OLAHRAGA -->
+    <section id="olahraga">
+        <h2 style="text-align:center; margin-bottom:30px;">🏆 Jenis Olahraga & Manfaat 🏆</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <i class="fas fa-running"></i>
+                <h3>Lari</h3>
+                <p>Meningkatkan stamina dan kesehatan jantung.</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-futbol"></i>
+                <h3>Sepak Bola</h3>
+                <p>Melatih kerja sama dan kebugaran tubuh.</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-basketball"></i>
+                <h3>Bola Basket</h3>
+                <p>Meningkatkan tinggi badan dan koordinasi.</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-dumbbell"></i>
+                <h3>Angkat Beban</h3>
+                <p>Membentuk otot dan meningkatkan kekuatan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="kontak">
+        <h2>📞 Hubungi Kami</h2>
+        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://wa.me/6281234567890" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:email@gmail.com"><i class="fas fa-envelope"></i></a>
+    </footer>
+
+</body>
+</html>

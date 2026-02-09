@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pengertian Olahraga</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* Background animasi warna orange */
+        body {
+            height: 100vh;
+            background: linear-gradient(270deg, orange, darkorange, #ffb347);
+            background-size: 600% 600%;
+            animation: bgAnim 10s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @keyframes bgAnim {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Kotak konten */
+        .box {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            width: 80%;
+            max-width: 500px;
+            border-radius: 20px;
+            text-align: center;
+            animation: muncul 1.5s ease;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        @keyframes muncul {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        h1 {
+            color: darkorange;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Animasi teks */
+        p:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Pengertian Olahraga</h1>
+        <p>
+            Olahraga adalah aktivitas fisik yang dilakukan secara teratur
+            untuk menjaga dan meningkatkan kesehatan tubuh, kebugaran jasmani,
+            serta kekuatan mental. Olahraga juga membantu melatih disiplin,
+            kerja sama, dan gaya hidup sehat.
+        </p>
+    </div>
+
+</body>
+</html>
